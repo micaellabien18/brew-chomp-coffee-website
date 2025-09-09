@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Brew & Chomp</title>
+  </head>
+  <body>
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="" class="nav__logo">
+                <img src="assets/logo.png" alt="logo image">
+                Brew & Chomp
+            </a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About Us</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#popular" class="nav__link">Popular</a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#recently" class="nav__link">Recently</a>
+                    </li>
+                </ul>
+
+                <!-- Close Button -->
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>   
+                </div>
+
+                <img src="assets/coffee-bean-4.png" alt="nav image" class="nav__img-1">
+                <img src="assets/coffee-bean-3.png" alt="nav image" class="nav__img-2">
+
+            </div>
+
+            <div class="nav__buttons">
+                <!-- Theme Change Button -->
+                <i class="ri-moon-line change-theme" id="theme-button"></i>
+
+                <!-- Toggle button -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="ri-apps-2-line"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!--==================== HOME ====================-->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <img src="assets/home-coffee-pastry.png" alt="home image" class="home__img">
+
+                <div class="home__data">
+                    <h1 class="home__title">
+                        Enjoy Delicious <br> Coffee & Pastries
+                    </h1>
+
+                    <p class="home__description">
+                    Enjoy a good time with the best coffee and pastries in 
+                    the café and brighten your day.
+                    </p>
+
+                    <a href="#" class="button">
+                        Order Now <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+            </div>
+
+            <img src="assets/coffee-bean-2.png" alt="home coffee bean" class="home__coffeebean-1">
+            <img src="assets/coffee-bean-4.png" alt="home coffee bean" class="home__coffeebean-2">
+
+        </section>
+
+        <!--==================== ABOUT ====================-->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+                <div class="about__data">
+                    <span class="section__subtitle">
+                        About Us
+                    </span>
+                    <h2 class="section__title about__title">
+                        We Provide <br> Quality Coffee & Pastries
+                    </h2>
+
+                    <p class="about__description">
+                        Our coffee and pastries come from the finest ingredients, 
+                        crafted with love and care. We believe in providing 
+                        a delightful experience with every bite and sip.
+                    </p>
+                </div>
+
+                <img src="assets/about-stall.png" alt="about image" class="about__img">
+            </div>
+
+            <img src="assets/coffee-bean-1.png" alt="about image" class="about__bean">
+        </section>
+
+        <!--==================== POPULAR ====================-->
+        <section class="popular section" id="popular">
+            <span class="section__subtitle">
+                The Best Treats
+            </span>
+            <h2 class="section__title">
+                Popular Items
+            </h2>
+
+            <div class="popular__container container grid">
+                <article class="popular__card">
+                    <img src="assets/popular-cappucino.png" alt="popular image" class="popular__img">
+
+                    <h3 class="popular name">Cappuccino</h3>
+                        <span class="popular__description">
+                            Rich and Creamy
+                        </span>
+
+                        <span class="popular__price">₱200.50</span>
+                            <button class="popular__button">
+                                <i class="ri-shopping-bag-line"></i>
+                            </button>
+                </article>
+
+                <article class="popular__card">
+                    <img src="assets/popular-croissant.png" alt="popular image" class="popular__img">
+
+                    <h3 class="popular name">Croissant</h3>
+                        <span class="popular__description">
+                            Flaky and Buttery
+                        </span>
+
+                        <span class="popular__price">₱130.60</span>
+                            <button class="popular__button">
+                                <i class="ri-shopping-bag-line"></i>
+                            </button>
+                </article>
+
+                <article class="popular__card">
+                    <img src="assets/popular-latte.png" alt="popular image" class="popular__img">
+
+                    <h3 class="popular name">Latte</h3>
+                        <span class="popular__description">
+                            Smooth and Velvety
+                        </span>
+
+                        <span class="popular__price">₱150.00</span>
+                            <button class="popular__button">
+                                <i class="ri-shopping-bag-line"></i>
+                            </button>
+                </article>
+            </div>
+        </section>
+
+        <!--==================== RECENTLY ====================-->
+        <section class="recently section" id="recently">
+            <div class="recently__container container grid">
+                <div class="recently__data">
+                    <span class="section__subtitle">
+                        Recently Added
+                    </span>
+                    <h2 class="section__title">
+                        Special Bundle <br>
+                        Delight
+                    </h2>
+
+                    <p class="recently__description">
+                        Check out our latest additions. Treat yourself to a 
+                        delightful experience with our new offerings.
+                    </p>
+
+                    <a href="#" class="button">
+                        Order Now <i class="ri-arrow-right-line"></i>
+                    </a>
+
+                    <img src="assets/coffee-bean-4.png" alt="recently image" class="recently__data-img">
+                </div>
+
+                <img src="assets/recently-bundle.png" alt="recently image" class="recently__img">
+            </div>
+
+            <img src="assets/coffee-bean-2.png" alt="recently image" class="recently__bean-1">
+            <img src="assets/coffee-bean-3.png" alt="recently image" class="recently__bean-2">
+
+        </section>
+
+        <!--==================== NEWSLETTER ====================-->
+        <section class="newsletter section">
+            <div class="newsletter__container container">
+                <div class="newsletter__content grid">
+                    <img src="assets/newsletter-coffee.png" alt="newsletter image" class="newsletter__img">
+
+                    <div class="newsletter__data">
+                        <span class="section__subtitle"> Newsletter</span>
+                        <h2 class="section__title">
+                            Subscribe For <br>
+                            Special Offers
+                        </h2>
+
+                        <form action="" class="newsletter__form">
+                            <input type="email" placeholder="Enter email" class="newsletter__input">
+
+                            <button class="button newsletter__button">
+                                Subscribe <i class="ri-send-plane-line"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <img src="assets/coffee-bean-4.png" alt="newsletter__img" class="newsletter__bean">
+            </div>
+            
+        </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+        <div class="footer__container container grid">
+            <div>
+                <a href="#" class="footer__logo">
+                    <img src="assets/logo.png" alt="logo image">
+                    Brew & Chomp
+                </a>
+
+                <p class="footer__description">
+                    Coffee for the body is not <br>
+                    enough. There must be treats <br>
+                    for the soul.
+                </p>
+            </div>
+
+            <div class="footer__content">
+                <div>
+                    <h3 class="footer__title">Main Menu</h3>
+                    <ul class="footer__links">
+                        <li>
+                            <a href="#" class="footer__link">About</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__link">Menus</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__link">Offer</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__link">Events</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer__title">Information</h3>
+                    <ul class="footer__links">
+                        <li>
+                            <a href="#" class="footer__link">Contact</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__link">Order & Returns</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__link">Videos</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__link">Reservation</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer__title">Address</h3>
+                    <ul class="footer__links">
+                        <li class="footer__information">
+                            Blk. 20 Lot 10 Pisado St.<br>
+                            Central Bicutan, Taguig City    
+                        </li>
+                        <li class="footer__information">
+                            9AM - 11PM
+                        </li>
+                       
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer__title">Social Media</h3>
+                    <ul class="footer__social">
+                       <a href="https://www.facebook.com/" target="_blank" class="footer__social-link">
+                        <i class="ri-facebook-box-fill"></i>
+                       </a> 
+
+                       <a href="https://www.instagram.com/" target="_blank" class="footer__social-link">
+                        <i class="ri-instagram-fill"></i>
+                       </a> 
+
+                       <a href="https://twitter.com/" target="_blank" class="footer__social-link">
+                        <i class="ri-twitter-fill"></i>
+                       </a> 
+
+                    </ul>
+                </div>
+            </div>
+
+            <img src="assets/coffee-bean-3.png" alt="footer image" class="footer__beanone">
+            <img src="assets/coffee-bean-3.png" alt="footer image" class="footer__beantwo">
+            <img src="assets/coffee-bean-1.png" alt="footer image" class="footer__beanthree">
+
+        </div>
+
+        <div class="footer__info container">
+            <span class="footer__copy">
+                &#169; Copyright Brew and Chomp. All rights reserved
+            </span>
+        </div>
+    </footer>
+
+    <a href="#" class="scrollup" id="scroll-up">
+       <i class="ri-arrow-up-line"></i>
+    </a>
+
+    <script src="js/scrollreveal.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
