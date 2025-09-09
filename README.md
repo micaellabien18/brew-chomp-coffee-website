@@ -1,4 +1,4 @@
-# Brew & Chomp Coffee Website
+# Brew & Chomp Website
 
 Brew & Chomp is a modern, visually appealing static responsive landing page for a coffee and pastry shop. It showcases the shop's offerings and provides information about the business. Built with HTML, CSS, and JavaScript.
 
